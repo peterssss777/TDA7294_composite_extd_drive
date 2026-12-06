@@ -8,17 +8,17 @@
 
 | Školní projekt | |
 |:--|:--|
-| Škola | `doplnit` |
-| Obor | `doplnit` |
-| Autor | `doplnit` |
-| Vedoucí práce | `doplnit` |
-| Školní rok | `doplnit` |
+| Škola | `SPSUL` |
+| Obor | `Mechanik elektrotechnik` |
+| Autor | `Peter Macej` |
+| Vedoucí práce | `Dominik Gerzanič` |
+| Školní rok | `3` |
 
 ## Princip
 
 U kompozitního zesilovače pracuje několik zesilovacích stupňů uvnitř **jedné společné zpětné vazby**. Jeden stupeň obvykle zajišťuje přesnost, druhý výkon a společná smyčka zmenšuje zkreslení celého zesilovače.
 
-**Zapojení.** Smyčku tvoří operační zesilovač **OPA2134** (IC1A) a výkonový obvod **TDA7294** (IC2). Výstup se přes rezistor R7 vrací na invertující vstup IC1A a dělič R7/R8 určuje celkové zesílení **1 + R7/R8 = 23×** (≈ 27,2 dB). TDA7294 má navíc vlastní zpětnou vazbu R4/R5 se stejným zesílením 23×, takže výstup operačního zesilovače má přibližně úroveň vstupního signálu. Kondenzátor C18 (470 µF) omezuje stejnosměrné zesílení na 1, takže se případný stejnosměrný posun na výstupu nezesiluje. Dvojice R16 ∥ C15 ve zpětné vazbě IC1A pravděpodobně slouží ke kmitočtové kompenzaci smyčky.
+**Zapojení.** Smyčku tvoří operační zesilovač **OPA2134** (IC1A) a výkonový obvod **TDA7294** (IC2). Výstup se přes rezistor R7 vrací na invertující vstup IC1A a dělič R7/R8 určuje celkové zesílení **1 + R7/R8 = 23×** (≈ 27,2 dB). TDA7294 má navíc vlastní zpětnou vazbu R4/R5 se stejným zesílením 23×, takže výstup operačního zesilovače má přibližně úroveň vstupního signálu. Kondenzátor C18 (470 µF) omezuje stejnosměrné zesílení na 1, takže se případný stejnosměrný posun na výstupu nezesiluje. Dvojice R16 ∥ C15 ve zpětné vazbě IC1A slouží ke kmitočtové kompenzaci smyčky.
 
 **Rozšířené buzení.** Výstup TDA7294 je posílen komplementární dvojicí výkonových tranzistorů **2SC5200N** (Q1, NPN) a **2SA1943** (Q2, PNP), jejichž kolektory jsou připojeny přímo na výstup. Napájení výkonových vývodů obvodu vede přes rezistory R1 a R2 (1 Ω). Proud, který obvod odebírá, na nich vytváří úbytek napětí, jenž přes bázové rezistory R14 a R15 (2,2 Ω) otevírá tranzistory. Ty pak převezmou část výstupního proudu a zvětší tak proud dosažitelný do zátěže. Otevírat se začínají při úbytku asi 0,6 V, tedy přibližně od proudu 0,6 A (odhad). Členy R13 + C17 a R12 + C16 (10 Ω + 100 nF) jsou zapojeny paralelně k R2 a R1 jako tlumicí RC členy.
 
