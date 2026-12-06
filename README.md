@@ -47,7 +47,7 @@ U kompozitního zesilovače pracuje několik zesilovacích stupňů uvnitř **je
 | Dolní mezní kmitočet vstupu | ≈ 7,2 Hz | – |
 | Vstupní citlivost pro plný výkon | ≈ 0,8 V RMS (odhad) | – |
 | Výstupní výkon | ≈ 42 W na 8 Ω (odhad) | až 100 W hudebního výkonu (THD 10 %, 8 Ω, ±40 V) |
-| Zatěžovací impedance | `doplnit` | 4 Ω a 8 Ω |
+| Zatěžovací impedance | `4 Ω až 8 Ω` | 4 Ω až 8 Ω |
 | Zkreslení THD | `doplnit` | – |
 
 Napájení se připojuje na konektor J3 (+30 V, GND, −30 V) a J4 (+15 V, GND, −15 V). Hodnoty napájení, zesílení a mezního kmitočtu vycházejí ze schématu. Odhad výkonu vychází z katalogového listu TDA7294 (min. 60 W na 8 Ω při ±35 V odpovídá úbytku napětí asi 4 V): U ≈ 30 V − 4 V = 26 V, P ≈ U² / (2 · R<sub>L</sub>) ≈ 42 W. Skutečné hodnoty je nutné ověřit měřením.
