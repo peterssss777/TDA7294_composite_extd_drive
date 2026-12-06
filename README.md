@@ -18,7 +18,7 @@
 
 U kompozitního zesilovače pracuje několik zesilovacích stupňů uvnitř **jedné společné zpětné vazby**. Jeden stupeň obvykle zajišťuje přesnost, druhý výkon a společná smyčka zmenšuje zkreslení celého zesilovače.
 
-**Rozšířené buzení.** `doplnit`
+**Rozšířené buzení.** `2SA1943/2SC5200`
 
 <!-- Stručně popište, co rozšířené buzení v tomto návrhu přináší (např. vyšší výstupní proud, práci do nižší impedance, větší rezervu) a jak je řešeno. -->
 
