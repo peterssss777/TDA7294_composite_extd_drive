@@ -4,7 +4,7 @@
 
 ## O projektu
 
-Školní projekt: návrh **kompozitního výkonového zesilovače** s integrovaným obvodem **TDA7294** a **rozšířeným buzením**. Návrh je zpracovaný v programu **KiCad**.
+Školní projekt: návrh a sestavení **kompozitního výkonového zesilovače** s integrovaným obvodem **TDA7294** a **rozšířeným buzením**. Návrh je zpracovaný v programu **KiCad**.
 
 | Školní projekt | |
 |:--|:--|
