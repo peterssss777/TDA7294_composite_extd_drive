@@ -8,11 +8,11 @@
 
 | Školní projekt | |
 |:--|:--|
-| Škola | `doplnit` |
-| Obor | `doplnit` |
-| Autor | `doplnit` |
-| Vedoucí práce | `doplnit` |
-| Školní rok | `doplnit` |
+| Škola | `SPSUL` |
+| Obor | `Mechanik elektrotechnik` |
+| Autor | `Peter Macej` |
+| Vedoucí práce | `Dominik Gerzanič` |
+| Školní rok | `3` |
 
 ## Princip
 
